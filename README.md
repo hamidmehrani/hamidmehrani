@@ -1,8 +1,9 @@
 <p align="center">
-  <img src="./assets/banner.png" alt="Hamid Mehrani — AI-native builder" width="100%" />
+  <img src="./assets/banner.png" alt="Hamid Mehrani — AI Automation Engineer" width="100%" />
 </p>
 
 <p align="center">
+  <a href="https://hamidmehrani.is-a.dev"><img src="https://img.shields.io/badge/portfolio-hamidmehrani.is--a.dev-00D084?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://exvorta.com"><img src="https://img.shields.io/badge/exvorta.com-live-059669?style=flat-square&logo=vercel&logoColor=white" alt="exvorta.com" /></a>
   <a href="https://linkedin.com/in/hamidmehrani"><img src="https://img.shields.io/badge/LinkedIn-hamidmehrani-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:hamid@exvorta.com"><img src="https://img.shields.io/badge/email-hamid@exvorta.com-0D0D0D?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -10,24 +11,27 @@
 
 ## Hi, I'm Hamid 👋
 
-**AI-native builder.** I ship production software by directing AI agent teams —
-architect → builder → QA → reviewer, automated quality gates, one-command
-production landing.
+**AI Automation Engineer.** I ship production systems by directing AI agent teams — architect → builder → QA → reviewer, automated quality gates, one-command production landing.
 
-I don't just prompt a model. I run an engineering pipeline where agents write
-scoped diffs, every change passes a real gate (type-check, build, tests, diff
-review), and shipping is a single command.
+I don't just prompt a model. I run an engineering pipeline where agents write scoped diffs, every change passes a real gate (type-check, build, tests, diff review), and shipping is a single command.
 
 ---
 
-### 🚀 Proof of work
+### 🚀 Production systems
 
-| Project | What it is | Stack |
+| System | What it is | Live |
 |---|---|---|
-| **[exvorta.com](https://exvorta.com)** · [repo](https://github.com/hamidmehrani/exvorta-main) | Live SaaS platform — built end-to-end by my agent pipeline | Next.js 15 · Payload CMS · PostgreSQL · Vercel |
-| **LeadGen Machine** | Cold-outreach engine, 30+ modules. 48,000+ B2B leads processed across 21 countries; AI reply classification, self-learning message loop, anti-ban architecture | Python · Claude API · OpenAI API |
-| **Website Audit Tool** | Puppeteer + Lighthouse + axe-core pipeline that turns any website into a client-ready proposal PDF | Node.js · Puppeteer · Lighthouse |
-| **[firoza.ir](https://firoza.ir)** | Export business site I built and operate | Next.js · CMS |
+| **Exvorta** | Trade Business OS — digital infrastructure for global traders | [exvorta.com](https://exvorta.com) |
+| **Hamesu** | Multi-tenant commerce OS — social sellers become full storefronts | [hamesu.ir](https://hamesu.ir) |
+| **Cvly** | AI career & salary intelligence | [cvly.ir](https://cvly.ir) |
+| **Firoza** | Wholesale Nishapur turquoise, export supply | [firoza.ir](https://www.firoza.ir/en) |
+| **RadinAI** | Software studio for AI automation | [radinai.ir](https://radinai.ir) |
+| **Leadvium** | AI outreach & B2B lead generation studio | [leadvium.pages.dev](https://leadvium.pages.dev) |
+
+### ⚙️ Engines
+
+- **LeadGen Machine** — Cold-outreach engine: lead discovery, verification, AI reply handling, self-learning message loop, multi-account sending.
+- **Website Audit Tool** — Puppeteer + Lighthouse + axe-core pipeline that turns any website into a client-ready proposal PDF.
 
 ---
 
@@ -71,7 +75,6 @@ spec → architect → parallel builders → automated QA gate → review → la
 
 ### 🔭 Currently
 
-Building **Exvorta Suite** — AI trade documents, shipment tracking, trade CRM,
-and market intelligence for importers and exporters.
+Building **Exvorta Suite** — AI trade documents, shipment tracking, trade CRM, and market intelligence for importers and exporters.
 
-📫 **hamid@exvorta.com** · [LinkedIn](https://linkedin.com/in/hamidmehrani) · [exvorta.com](https://exvorta.com)
+📫 **hamid@exvorta.com** · [Portfolio](https://hamidmehrani.is-a.dev) · [LinkedIn](https://linkedin.com/in/hamidmehrani) · [exvorta.com](https://exvorta.com)
